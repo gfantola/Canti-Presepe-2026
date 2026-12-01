@@ -1,64 +1,80 @@
 # Canti Presepe 2026
 
-Libretto digitale dei canti del Presepe Vivente 2026 della Parrocchia Salesiana San Paolo di Cagliari.
+Libretto digitale dei canti del Presepe Vivente 2026 della Parrocchia Salesiana San Paolo di Cagliari, parte del progetto Liturgia digitale.
 
-## Accesso al libretto
+**Versione 18 — 01/12/2026, ore 10:49 (ora italiana)**
 
-https://gfantola.github.io/Canti-Presepe-2026/
+## Accesso
+
+[Apri il libretto](https://gfantola.github.io/Canti-Presepe-2026/)
 
 ## Funzionalità
 
-- Consultazione dei 10 canti del Presepe Vivente.
-- Ricerca per numero, titolo e contenuto testuale.
-- Gestione dei canti preferiti.
-- Riproduzione integrata delle registrazioni MP3, ove disponibili.
-- Collegamenti a YouTube, Spotify e Amazon Music.
-- Regolazione della dimensione dei caratteri.
-- Modalità chiara e scura.
-- Interfaccia ottimizzata per smartphone.
-- Indicazione della versione, della data e dell'ora dell'ultimo aggiornamento.
+- Dieci canti, ricerca per numero, titolo e testo, preferiti, modalità chiara/scura e dimensione del testo regolabile.
+- Schede uniformi, espandibili toccandole; comandi audio e preferiti indipendenti.
+- Lettore MP3 discreto, prioritario rispetto ai collegamenti YouTube, Spotify e Amazon Music, allineati a destra.
+- Modalità di lettura senza distrazioni e navigazione tra i canti.
+- Accordi opzionali, nascosti al primo utilizzo; trasposizione per semitoni e ripristino della tonalità solo quando gli accordi sono visibili.
+- Comando Schermo acceso, con indicazione dello stato effettivo.
+- Preferenze salvate localmente nel browser.
+- Versione, data e ora dell'ultimo aggiornamento nel footer.
 
-## Caratteristiche tecniche
+## Repertorio
 
-Applicazione web statica realizzata in HTML, CSS e JavaScript, pubblicata mediante GitHub Pages, senza necessità di server dedicati o database.
+| N. | Canto | MP3 | Accordi |
+|---|---|---|---|
+| 1 | Il Natale di Francesco | Sì | — |
+| 2 | Santa Notte | Sì | La maggiore* |
+| 3 | Venite Fedeli | Sì | Fa maggiore* |
+| 4 | Magnificat (1) | — | — |
+| 5 | Sarà Natale se | Sì | — |
+| 6 | Tu scendi dalle stelle | Sì | Sol maggiore* |
+| 7 | Magnificat RNS | Sì | — |
+| 8 | Il Signor verrà – Jingle Bells | — | — |
+| 9 | È Natale – Forza Venite Gente | Sì | — |
+| 10 | Batti le ali | Sì | — |
 
-## Manutenzione
+\* Accompagnamenti semplificati da verificare durante le prove del coro; non costituiscono trascrizioni certificate delle registrazioni. La trasposizione modifica soltanto gli accordi visualizzati, non l'audio.
 
-Le modifiche ai testi, ai collegamenti musicali e all'interfaccia vengono effettuate aggiornando il file `index.html`.
+## Struttura e manutenzione
 
-Le registrazioni MP3 devono essere caricate nella stessa cartella del file HTML, rispettando esattamente i nomi dei file.
+Applicazione statica HTML, CSS e JavaScript, pubblicata tramite GitHub Pages; non richiede database o server dedicati.
 
-## Criteri grafici e funzionali
+- `index.html`: interfaccia, repertorio, collegamenti, loghi incorporati e logica dell'applicazione.
+- `README.md`: documentazione e cronologia delle versioni.
+- File MP3: nella stessa cartella di `index.html`, con i nomi esatti indicati nel repertorio JavaScript.
 
-- Identità visiva coordinata con il libretto dei canti della Messa.
-- Loghi della Parrocchia Salesiana San Paolo e di Don Bosco.
-- Icona dell'applicazione raffigurante la Natività su sfondo blu.
-- Priorità all'ascolto tramite MP3 rispetto ai servizi musicali esterni.
-- Schede dei canti di altezza uniforme.
-- Apertura del testo mediante pressione sulla scheda, senza interferire con i comandi audio e i preferiti.
+Per modificare un canto, aggiornare la relativa voce dell'array `songs` in `index.html`. Il campo `text` contiene il testo; `links` contiene i riferimenti ai servizi musicali; `audio` contiene il nome del file MP3. Il campo facoltativo `harmony` contiene `key` (tonalità originale in notazione internazionale) e `rows` (cambi di accordo associati alle righe del testo, con posizione del carattere e simbolo dell'accordo). Se si modifica un testo con accordi, verificare anche gli indici delle righe e le posizioni dei cambi armonici. Gli accordi sono visualizzati in notazione italiana.
 
-## Stato del progetto
+Per pubblicare un aggiornamento, sostituire `index.html` e `README.md` nel branch `main`, aggiungendo soltanto eventuali nuovi MP3. Conservare i file audio esistenti. Aggiornare versione, data e ora italiana sia nel footer sia nel README. Verificare la pubblicazione su GitHub Pages e il funzionamento su smartphone.
 
-Versione corrente: **17**
+## Schermo acceso e funzionamento offline
 
-Ultimo aggiornamento: 30 novembre 2026, ore 09:06.
+La funzione Schermo acceso utilizza la Screen Wake Lock API. Richiede un browser compatibile e un contesto sicuro (HTTPS); può essere sospesa quando la pagina passa in secondo piano o per decisione del sistema operativo. L'applicazione tenta di riattivarla al ritorno in primo piano se la preferenza è attiva.
 
-- Canti disponibili: 10/10
-- Registrazioni MP3: 8/10
-- Testi soggetti a eventuali revisioni.
+Il testo è incorporato nell'HTML e può essere consultato da una copia locale. La disponibilità offline dell'intero sito pubblicato e delle registrazioni non è garantita: gli MP3 devono essere accessibili localmente o tramite rete, mentre i servizi esterni richiedono Internet.
 
-## Cronologia delle versioni
+## Criteri di sviluppo
 
-| Versioni | Principali modifiche |
+Grafica sobria, minimalista, coordinata con il libretto dei canti della Messa; priorità agli smartphone; loghi della parrocchia e di Don Bosco; identità dell'app con Natività blu e oro. Conservare le funzionalità già approvate e distinguere gli accompagnamenti sperimentali da quelli verificati.
+
+## Cronologia
+
+| Versioni | Modifiche principali |
 |---|---|
-| V1–V4 | Sviluppo iniziale e definizione dell'identità grafica |
-| V5–V7 | Aggiornamento dei collegamenti musicali e dei testi |
-| V8–V15 | Integrazione progressiva delle registrazioni MP3 |
-| V16 | Allineamento dei servizi musicali sulla stessa riga del lettore MP3 |
-| V17 | Uniformazione delle schede, apertura estesa del testo e indicazione della versione nel footer |
+| V1–V4 | Sviluppo iniziale e identità grafica |
+| V5–V7 | Collegamenti musicali, correzione del canto 8 e primo MP3 |
+| V8–V15 | Lettori discreti e integrazione progressiva di otto MP3 |
+| V16 | Servizi musicali sulla stessa riga del lettore, allineati a destra |
+| V17 | Schede uniformi, dicitura Solo testo, apertura estesa e footer di versione |
+| V18 | Accordi opzionali per tre canti, trasposizione condizionata alla loro visualizzazione, preferenze e Screen Wake Lock |
+
+## Verifiche ancora necessarie
+
+- Controllare i cambi di accordo con i musicisti durante le prove.
+- Verificare resa grafica, riproduzione audio e Wake Lock su smartphone dopo la pubblicazione.
+- Integrare eventuali revisioni dei testi e ulteriori accordi quando disponibili.
 
 ## Diritti e crediti
 
-Progetto destinato a supportare il Presepe Vivente della Parrocchia Salesiana San Paolo.
-
-I diritti sui testi, sulle composizioni musicali, sulle registrazioni e sulle immagini appartengono ai rispettivi titolari. La pubblicazione dei materiali è subordinata alle necessarie autorizzazioni.
+Progetto a supporto del Presepe Vivente della Parrocchia Salesiana San Paolo. I diritti sui testi, sulle composizioni, sugli arrangiamenti, sulle registrazioni e sulle immagini appartengono ai rispettivi titolari. La pubblicazione è subordinata alle necessarie autorizzazioni.

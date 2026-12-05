@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f3f3f5">
+<meta name="description" content="Karaoke di Batti le ali per il Presepe vivente 2026.">
+<title>Batti le ali · Karaoke del Presepe</title>
+<link rel="icon" href="parish.webp">
+<script defer src="batti-cues.js?v=1"></script>
+<script defer src="karaoke.js?v=2"></script>
+<link rel="stylesheet" href="karaoke.css?v=2">
+</head>
+<body>
+<header class="site-head"><div class="brand">
+<img class="parish" src="parish.webp" alt="Salesiani Don Bosco Cagliari San Paolo">
+<div class="heading"><small>Libretto dei canti</small><h1>Presepe vivente 2026</h1><p>Parrocchia San Paolo · Cagliari</p></div>
+<img class="bosco" src="bosco.webp" alt="Don Bosco">
+</div></header>
+<main>
+<a class="back-to-book" href="../">‹ Libretto dei canti</a>
+
+<section class="song" aria-label="Karaoke di Batti le ali">
+<div class="song-head"><span class="number" aria-label="Canto numero 10">10</span><div class="song-title"><h2>Batti le ali</h2><p>Karaoke · voce guida</p></div><button id="displayBtn" type="button" aria-pressed="false" aria-describedby="exitHint"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg><span>Schermo intero</span></button></div>
+<section id="panel" class="stage" aria-label="Testo del canto">
+<div id="section">Pronti a cantare</div>
+<div id="current" class="slot current" aria-label="Riga da cantare"><p class="row">Tocca «Avvia il canto»</p></div>
+<svg id="attack-ring" class="attack-ring" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><circle class="attack-guide" cx="16" cy="16" r="12"/><circle class="attack-progress" cx="16" cy="16" r="12" pathLength="100"/></svg>
+<div id="next" class="slot next" aria-label="Riga successiva"></div>
+</section>
+<div class="controls">
+<div class="seek"><span id="elapsed">0:00</span><input id="seek" aria-label="Posizione nel canto" type="range" min="0" max="1" value="0" step=".05"><span id="duration">–:–</span></div>
+<div class="actions"><button id="restart" type="button">Ricomincia</button><button id="play" type="button">Avvia il canto</button></div>
+<fieldset class="practice"><legend>Prova gli attacchi</legend><div><button type="button" data-stanza="1">Strofa 1</button><button type="button" data-stanza="2">Strofa 2</button><button type="button" data-stanza="Ritornello">Ritornello</button></div></fieldset>
+<p id="exitHint" class="hint">A schermo intero, tocca il testo o premi Esc per tornare ai comandi.</p>
+<p id="notice" role="status"></p>
+</div>
+</section>
+<audio id="sound" preload="metadata" playsinline src="../Batti%20le%20ali.mp3"></audio>
+<noscript>Apri la pagina in un browser con JavaScript per riprodurre il karaoke.</noscript>
+</main>
+<footer>Parrocchia di San Paolo · Natale 2026</footer>
+</body>
+</html>

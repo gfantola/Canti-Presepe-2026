@@ -2,78 +2,62 @@
 
 Libretto digitale dei canti del Presepe Vivente 2026 della Parrocchia Salesiana San Paolo di Cagliari, parte del progetto Liturgia digitale.
 
-**Versione 18 — 01/12/2026, ore 10:49 (ora italiana)**
+**Versione 30 del libretto · 05/12/2026 – 12:14 (ora italiana)**
 
-## Accesso
+- [Apri il libretto](https://gfantola.github.io/Canti-Presepe-2026/)
+- [Scarica il PDF da stampare](https://gfantola.github.io/Canti-Presepe-2026/Canti_Presepe_2026_da_stampare.pdf?v=21)
 
-[Apri il libretto](https://gfantola.github.io/Canti-Presepe-2026/)
+## Come si usa
 
-## Funzionalità
-
-- Dieci canti, ricerca per numero, titolo e testo, preferiti, modalità chiara/scura e dimensione del testo regolabile.
-- Schede uniformi, espandibili toccandole; comandi audio e preferiti indipendenti.
-- Lettore MP3 discreto, prioritario rispetto ai collegamenti YouTube, Spotify e Amazon Music, allineati a destra.
-- Modalità di lettura senza distrazioni e navigazione tra i canti.
-- Accordi opzionali, nascosti al primo utilizzo; trasposizione per semitoni e ripristino della tonalità solo quando gli accordi sono visibili.
-- Comando Schermo acceso, con indicazione dello stato effettivo.
-- Preferenze salvate localmente nel browser.
-- Versione, data e ora dell'ultimo aggiornamento nel footer.
+- Tocca il titolo di un canto per aprire il testo. Puoi cercare per numero, titolo o parole, salvare i preferiti, cambiare tema e ingrandire il testo.
+- Negli otto canti con registrazione, **Ascolta MP3** apre il lettore. Il pulsante rosso **Karaoke** è sulla stessa riga, al posto delle icone di YouTube, Spotify e Amazon Music. Non servono account su quei servizi.
+- Nel karaoke la registrazione fa da voce guida. Il testo si colora secondo le sillabe cantate, mantenendo le parole intere. La riga successiva resta in anteprima e i passaggi tra righe sono sfumati.
+- La **corona rossa** si svuota negli ultimi **2,2 secondi** prima di una nuova entrata, non a ogni cambio di riga. I pulsanti sotto il lettore consentono di provare strofe, ritornelli o altri passaggi, a seconda del canto.
+- In **Schermo intero** il lettore e i comandi spariscono: rimangono il testo e la corona agli attacchi. Tocca il testo o premi Esc per tornare ai comandi.
+- Il **PDF** è un unico foglio A4 orizzontale, fronte-retro, con tre colonne per facciata e i loghi della parrocchia e di Don Bosco. Per la stampa fronte-retro seleziona **ribalta sul lato corto**.
 
 ## Repertorio
 
-| N. | Canto | MP3 | Accordi |
-|---|---|---|---|
-| 1 | Il Natale di Francesco | Sì | — |
-| 2 | Santa Notte | Sì | La maggiore* |
-| 3 | Venite Fedeli | Sì | Fa maggiore* |
-| 4 | Magnificat (1) | — | — |
-| 5 | Sarà Natale se | Sì | — |
-| 6 | Tu scendi dalle stelle | Sì | Sol maggiore* |
-| 7 | Magnificat RNS | Sì | — |
-| 8 | Il Signor verrà – Jingle Bells | — | — |
-| 9 | È Natale – Forza Venite Gente | Sì | — |
-| 10 | Batti le ali | Sì | — |
+| N. | Canto | MP3 | Karaoke | Accordi |
+|---|---|---|---|---|
+| 1 | Il Natale di Francesco | Sì | [Apri](https://gfantola.github.io/Canti-Presepe-2026/karaoke/il-natale-di-francesco.html) | — |
+| 2 | Santa Notte | Sì | [Apri](https://gfantola.github.io/Canti-Presepe-2026/karaoke/santa-notte.html) | La maggiore* |
+| 3 | Venite Fedeli | Sì | [Apri](https://gfantola.github.io/Canti-Presepe-2026/karaoke/venite-fedeli.html) | Fa maggiore* |
+| 4 | Magnificat (1) | — | — | — |
+| 5 | Sarà Natale se | Sì | [Apri](https://gfantola.github.io/Canti-Presepe-2026/karaoke/sara-natale-se.html) | — |
+| 6 | Tu scendi dalle stelle | Sì | [Apri](https://gfantola.github.io/Canti-Presepe-2026/karaoke/tu-scendi-dalle-stelle.html) | Sol maggiore* |
+| 7 | Magnificat – RNS | Sì | [Apri](https://gfantola.github.io/Canti-Presepe-2026/karaoke/magnificat-rns.html) | — |
+| 8 | Il Signor verrà – Jingle Bells | — | — | — |
+| 9 | È Natale – Forza Venite Gente | Sì | [Apri](https://gfantola.github.io/Canti-Presepe-2026/karaoke/e-natale.html) | — |
+| 10 | Batti le ali | Sì | [Apri](https://gfantola.github.io/Canti-Presepe-2026/karaoke/batti-le-ali.html) | — |
 
-\* Accompagnamenti semplificati da verificare durante le prove del coro; non costituiscono trascrizioni certificate delle registrazioni. La trasposizione modifica soltanto gli accordi visualizzati, non l'audio.
+\* Accompagnamenti semplificati da verificare durante le prove; non sono trascrizioni delle registrazioni. La trasposizione modifica soltanto gli accordi a schermo, non l’audio.
+
+**Magnificat (1)** e **Il Signor verrà – Jingle Bells** restano consultabili come testo: non hanno un MP3 nel libretto. Il **Magnificat RNS** è un canto distinto e ha il suo karaoke.
 
 ## Struttura e manutenzione
 
-Applicazione statica HTML, CSS e JavaScript, pubblicata tramite GitHub Pages; non richiede database o server dedicati.
+Applicazione statica HTML, CSS e JavaScript pubblicata via GitHub Pages dal branch `main`.
 
-- `index.html`: interfaccia, repertorio, collegamenti, loghi incorporati e logica dell'applicazione.
-- `README.md`: documentazione e cronologia delle versioni.
-- File MP3: nella stessa cartella di `index.html`, con i nomi esatti indicati nel repertorio JavaScript.
+- `index.html`: repertorio (`songs`), collegamenti ai karaoke (`karaokePages`), modalità di lettura, accordi e preferenze. I riferimenti storici ai servizi esterni rimangono nei dati `songs.links`, ma non vengono mostrati nelle schede con karaoke.
+- `karaoke/`: una pagina HTML e un file di tempi per ogni registrazione; i karaoke condividono `karaoke.js` e `karaoke.css`.
+- I file **MP3** sono nella cartella principale. Conservare i nomi esatti, anche maiuscole, spazi e accenti: sia le schede sia il karaoke usano quelle registrazioni.
+- `Canti_Presepe_2026_da_stampare.pdf`: libretto per la stampa.
 
-Per modificare un canto, aggiornare la relativa voce dell'array `songs` in `index.html`. Il campo `text` contiene il testo; `links` contiene i riferimenti ai servizi musicali; `audio` contiene il nome del file MP3. Il campo facoltativo `harmony` contiene `key` (tonalità originale in notazione internazionale) e `rows` (cambi di accordo associati alle righe del testo, con posizione del carattere e simbolo dell'accordo). Se si modifica un testo con accordi, verificare anche gli indici delle righe e le posizioni dei cambi armonici. Gli accordi sono visualizzati in notazione italiana.
+Se cambia il testo, controllare sia i tempi del karaoke sia gli eventuali riferimenti agli accordi (`harmony.rows`). Nel karaoke aggiornare separatamente i tempi se cambia la registrazione. Dopo una modifica, aggiornare la versione nel footer e qui, e verificare su GitHub Pages testo, audio e pulsanti dei canti interessati.
 
-Per pubblicare un aggiornamento, sostituire `index.html` e `README.md` nel branch `main`, aggiungendo soltanto eventuali nuovi MP3. Conservare i file audio esistenti. Aggiornare versione, data e ora italiana sia nel footer sia nel README. Verificare la pubblicazione su GitHub Pages e il funzionamento su smartphone.
-
-## Schermo acceso e funzionamento offline
-
-La funzione Schermo acceso utilizza la Screen Wake Lock API. Richiede un browser compatibile e un contesto sicuro (HTTPS); può essere sospesa quando la pagina passa in secondo piano o per decisione del sistema operativo. L'applicazione tenta di riattivarla al ritorno in primo piano se la preferenza è attiva.
-
-Il testo è incorporato nell'HTML e può essere consultato da una copia locale. La disponibilità offline dell'intero sito pubblicato e delle registrazioni non è garantita: gli MP3 devono essere accessibili localmente o tramite rete, mentre i servizi esterni richiedono Internet.
-
-## Criteri di sviluppo
-
-Grafica sobria, minimalista, coordinata con il libretto dei canti della Messa; priorità agli smartphone; loghi della parrocchia e di Don Bosco; identità dell'app con Natività blu e oro. Conservare le funzionalità già approvate e distinguere gli accompagnamenti sperimentali da quelli verificati.
+Il testo incorporato si può consultare anche da una copia locale. Il sito online e gli MP3 non sono garantiti offline. L’opzione **Schermo acceso** usa la Screen Wake Lock API dove supportata; il dispositivo può sospenderla quando la pagina passa in secondo piano.
 
 ## Cronologia
 
 | Versioni | Modifiche principali |
 |---|---|
-| V1–V4 | Sviluppo iniziale e identità grafica |
-| V5–V7 | Collegamenti musicali, correzione del canto 8 e primo MP3 |
-| V8–V15 | Lettori discreti e integrazione progressiva di otto MP3 |
-| V16 | Servizi musicali sulla stessa riga del lettore, allineati a destra |
-| V17 | Schede uniformi, dicitura Solo testo, apertura estesa e footer di versione |
-| V18 | Accordi opzionali per tre canti, trasposizione condizionata alla loro visualizzazione, preferenze e Screen Wake Lock |
-
-## Verifiche ancora necessarie
-
-- Controllare i cambi di accordo con i musicisti durante le prove.
-- Verificare resa grafica, riproduzione audio e Wake Lock su smartphone dopo la pubblicazione.
-- Integrare eventuali revisioni dei testi e ulteriori accordi quando disponibili.
+| V1–V18 | Libretto digitale, otto MP3, ricerca e preferiti, accordi opzionali, trasposizione e opzione Schermo acceso |
+| V19–V21 | Correzione del testo di *Venite Fedeli* e PDF A4 fronte-retro a tre colonne, con i loghi |
+| V22–V23 | Primi karaoke: *Venite Fedeli* e *Il Natale di Francesco* |
+| V24 | Pulsante rosso **Karaoke** accanto all’MP3, al posto delle icone dei servizi esterni |
+| V25–V26 | *Magnificat RNS* e *Santa Notte*; corona circolare per gli attacchi su tutti i karaoke pubblicati |
+| V27–V30 | Aggiunti *Sarà Natale se*, *Tu scendi dalle stelle*, *È Natale* e *Batti le ali*: karaoke per tutti gli otto canti con MP3 |
 
 ## Diritti e crediti
 

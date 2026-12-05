@@ -23,12 +23,19 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline
 .slot{display:grid;place-items:center;overflow:hidden;grid-template-areas:'line'}
 .slot .row{grid-area:line;margin:0;text-wrap:balance;max-width:100%;will-change:opacity,transform;overflow-wrap:normal}
 .current{min-height:2.6em;font-size:clamp(1.48rem,5.6vw,2.9rem);line-height:1.26;font-weight:730}
-.next{min-height:2.6em;font-size:clamp(1.03rem,3.55vw,1.54rem);line-height:1.3;color:var(--muted);margin-top:7px}
+.next{min-height:2.6em;font-size:clamp(1.03rem,3.55vw,1.54rem);line-height:1.3;color:var(--muted);margin-top:0}
 .word{white-space:nowrap}
 .sy{position:relative}
 .current .sy{color:var(--ink)}
 .current .sy.sung{color:var(--accent)}
-.next .sy.prep::after{content:'';position:absolute;inset:auto 0 -.19em;height:.13em;background:var(--soft);border-radius:99px;background-image:linear-gradient(90deg,var(--accent) 0%,var(--accent) var(--prep,0%),transparent var(--prep,0%),transparent 100%)}
+/* A fixed slot keeps the lyrics still when the count-in appears. */
+.attack-ring{display:block;width:27px;height:27px;margin:2px auto 0;visibility:hidden;pointer-events:none}
+.attack-ring.is-visible{visibility:visible}
+.attack-ring circle{fill:none;stroke-width:3.5}
+.attack-guide{stroke:var(--soft)}
+.attack-progress{stroke:var(--accent);stroke-dasharray:var(--attack-fill,0) 100;transform:rotate(-90deg);transform-origin:center}
+body.projection .attack-ring{width:clamp(34px,6.6vmin,58px);height:clamp(34px,6.6vmin,58px)}
+
 .controls{padding:9px 14px 13px}
 .seek{display:grid;grid-template-columns:2.65rem 1fr 2.65rem;gap:8px;align-items:center;font-size:.875rem;color:var(--muted);font-variant-numeric:tabular-nums}
 .seek span:last-child{text-align:right}input[type=range]{width:100%;margin:0;accent-color:var(--accent);height:30px}

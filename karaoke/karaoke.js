@@ -2,10 +2,12 @@
 const byId=id=>document.getElementById(id);
 const audio=byId('sound'),seek=byId('seek'),play=byId('play'),section=byId('section'),panel=byId('panel'),notice=byId('notice');
 const current=byId('current'),future=byId('next'),display=byId('displayBtn'),cues=window.CANTO||[];
+const attackRing=byId('attack-ring'),attackLead=2.2;
+const refrainOpening=cues.find(x=>x.section==='Ritornello'&&x.words.length)?.text;
 const reduce=window.matchMedia('(prefers-reduced-motion: reduce)');
 let drawKey='',elapsedKey=-1,frame=0,isBig=false,wentFull=false,wake=null,activeParts=[],prep=null,startOverride=null,lastSync=0;
 const clock=s=>Number.isFinite(s)?Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0'):'–:–';
-const firstFor=n=>cues.find(x=>x.section==='Strofa '+n);
+const firstFor=n=>cues.find(x=>x.section===(/^\d+$/.test(n)?'Strofa '+n:n));
 function indexAt(t) {
  let lo=0,hi=cues.length;
  while(lo<hi){const mid=(lo+hi)>>1;if(cues[mid].at<=t)lo=mid+1;else hi=mid;}
@@ -55,18 +57,16 @@ function draw(direct=false){
   const animated=!direct&&!audio.paused&&!audio.seeking;
   transition(current,a.row,animated);transition(future,b.row,animated);
   activeParts=a.parts;
-  prep=b.parts[0]??null;
+  prep=nextData?.words?.length&&(!rowData||rowData.section!==nextData.section||(nextData.section==='Ritornello'&&nextData.text===refrainOpening))?nextData.at:null;
  }
  for(const s of activeParts){
   const entered=t+0.02>=s.start;
   if(entered!==s.pct){s.pct=entered;s.el.classList.toggle('sung',entered);}
  }
- if(prep){
-  const d=prep.start-t,anticipate=1.35;
-  const isNear=d>0&&d<=anticipate;
-  prep.el.classList.toggle('prep',isNear);
-  if(isNear)prep.el.style.setProperty('--prep',Math.round(100*(1-d/anticipate))+'%');
- }
+ const remaining=prep===null?0:prep-t;
+ const inCountdown=remaining>0&&remaining<=attackLead;
+ attackRing.classList.toggle('is-visible',inCountdown);
+ if(inCountdown)attackRing.style.setProperty('--attack-fill',(100*remaining/attackLead).toFixed(2));
  if((!audio.paused||direct)&&Number.isFinite(audio.duration))seek.value=t;
  const sec=Math.floor(t);if(sec!==elapsedKey){elapsedKey=sec;byId('elapsed').textContent=clock(t);}
 }

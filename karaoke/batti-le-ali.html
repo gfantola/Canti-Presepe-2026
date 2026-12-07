@@ -9,7 +9,8 @@
 <link rel="icon" href="parish.webp">
 <script defer src="batti-cues.js?v=1"></script>
 <script defer src="karaoke.js?v=2"></script>
-<link rel="stylesheet" href="karaoke.css?v=2">
+<script defer src="karaoke-tracce.js?v=34"></script>
+<link rel="stylesheet" href="karaoke.css?v=34">
 </head>
 <body>
 <header class="site-head"><div class="brand">
@@ -21,7 +22,12 @@
 <a class="back-to-book" href="../">‹ Libretto dei canti</a>
 
 <section class="song" aria-label="Karaoke di Batti le ali">
-<div class="song-head"><span class="number" aria-label="Canto numero 10">10</span><div class="song-title"><h2>Batti le ali</h2><p>Karaoke · voce guida</p></div><button id="displayBtn" type="button" aria-pressed="false" aria-describedby="exitHint"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg><span>Schermo intero</span></button></div>
+<div class="song-head"><span class="number" aria-label="Canto numero 10">10</span><div class="song-title"><h2>Batti le ali</h2><p>Karaoke · testo sincronizzato</p></div><button id="displayBtn" type="button" aria-pressed="false" aria-describedby="exitHint"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg><span>Schermo intero</span></button></div>
+<fieldset class="tracce" id="karaoke-tracks" data-base-src="audio/batti-le-ali-base-con-guida.mp3?v=34">
+<legend>Scegli la traccia audio</legend>
+<div><button type="button" aria-pressed="true" data-traccia="voce" aria-describedby="trackHint">Con voce</button><button type="button" aria-pressed="false" data-traccia="guida" aria-describedby="trackHint">Base con guida</button></div>
+<p id="trackHint">Base con guida: senza cantato, con melodia strumentale.</p>
+</fieldset>
 <section id="panel" class="stage" aria-label="Testo del canto">
 <div id="section">Pronti a cantare</div>
 <div id="current" class="slot current" aria-label="Riga da cantare"><p class="row">Tocca «Avvia il canto»</p></div>

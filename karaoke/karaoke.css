@@ -58,3 +58,11 @@ body.projection .next{font-size:clamp(1.34rem,4.6vw,3.35rem)}
 @media(max-height:500px) and (orientation:landscape){body.projection .current{font-size:clamp(1.9rem,8.5vh,4rem)}body.projection .next{font-size:clamp(1.16rem,5.3vh,2.4rem)}}
 
 .back-to-book{display:inline-flex;align-items:center;min-height:36px;margin:0 0 .45rem;color:var(--accent,#ae171b);font-size:.875rem;text-decoration:none}.back-to-book:focus-visible{outline:2px solid currentColor}:fullscreen .back-to-book,body.projection .back-to-book{display:none}
+
+.tracce{margin:0;padding:0 12px 12px;min-width:0;border:0;text-align:center}
+.tracce legend{margin:auto;padding:0 4px 5px;color:var(--muted);font-size:.875rem}
+.tracce div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;max-width:385px;margin:auto}
+.tracce button{font-size:.9rem;line-height:1.15}
+.tracce button[aria-pressed="true"]{color:var(--accent);border-color:var(--accent);background:var(--soft)}
+.tracce p{margin:5px 0 0;color:var(--muted);font-size:.81rem}
+body.projection .tracce{display:none}

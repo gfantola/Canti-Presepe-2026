@@ -76,3 +76,7 @@ Per rendere rilevabili i prossimi rilasci, incrementare insieme il numero a piè
 ### Versione 33
 
 Dalla cima del libretto si può anche trascinare verso il basso e rilasciare per controllare gli aggiornamenti. Il gesto non si attiva mentre si scorre il testo più in basso. Il pulsante in fondo resta disponibile.
+
+### Versione 34
+
+Tutti e otto i karaoke offrono **Con voce**, con la registrazione originale, e **Base con guida**, con l’accompagnamento e la melodia strumentale. Sillabe, corona degli attacchi, schermo intero e pulsante **Ascolta MP3** restano invariati. In *Tu scendi dalle stelle* è stato rifinito il sostegno delle note lunghe della guida. I due canti senza MP3 restano disponibili come testo.

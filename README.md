@@ -72,3 +72,7 @@ Solo per **Tu scendi dalle stelle**, il karaoke permette di scegliere **Con voce
 L’ultima riga del libretto contiene **Controlla aggiornamenti**. La versione installata è confrontata con `version.json` senza cache: una versione nuova si apre con un URL non memorizzato. L’opzione non cancella preferenze o preferiti e richiede una connessione.
 
 Per rendere rilevabili i prossimi rilasci, incrementare insieme il numero a piè di pagina, l’attributo `data-version` e `version.json` nello stesso commit di pubblicazione.
+
+### Versione 33
+
+Dalla cima del libretto si può anche trascinare verso il basso e rilasciare per controllare gli aggiornamenti. Il gesto non si attiva mentre si scorre il testo più in basso. Il pulsante in fondo resta disponibile.

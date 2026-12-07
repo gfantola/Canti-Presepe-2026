@@ -84,3 +84,7 @@ Tutti e otto i karaoke offrono **Con voce**, con la registrazione originale, e *
 ### Versione 35
 
 In **È Natale** la melodia strumentale della **Base con guida** è più presente (+3 dB sulla guida), senza cambiare attacchi, tonalità o sillabe. Gli altri karaoke e la traccia **Con voce** non cambiano.
+
+### Versione 36
+
+Nelle due strofe di **Il Natale di Francesco** gli attacchi della guida strumentale sono allineati ai tempi delle sillabe già pubblicati. Il testo, la traccia **Con voce**, il ritornello e il ponte non sono stati rielaborati.

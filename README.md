@@ -66,3 +66,9 @@ Progetto a supporto del Presepe Vivente della Parrocchia Salesiana San Paolo. I 
 ### Versione 31
 
 Solo per **Tu scendi dalle stelle**, il karaoke permette di scegliere **Con voce** (audio originale) o **Base con guida** (accompagnamento senza cantato con melodia strumentale). Il cambio traccia riporta il brano all’inizio e non avvia la riproduzione. Sillabe, conto alla rovescia, prove di attacco e schermo intero sono identici per entrambe le tracce. Il pulsante **Ascolta MP3** e gli altri canti non cambiano.
+
+### Versione 32
+
+L’ultima riga del libretto contiene **Controlla aggiornamenti**. La versione installata è confrontata con `version.json` senza cache: una versione nuova si apre con un URL non memorizzato. L’opzione non cancella preferenze o preferiti e richiede una connessione.
+
+Per rendere rilevabili i prossimi rilasci, incrementare insieme il numero a piè di pagina, l’attributo `data-version` e `version.json` nello stesso commit di pubblicazione.

@@ -62,3 +62,7 @@ Il testo incorporato si può consultare anche da una copia locale. Il sito onlin
 ## Diritti e crediti
 
 Progetto a supporto del Presepe Vivente della Parrocchia Salesiana San Paolo. I diritti sui testi, sulle composizioni, sugli arrangiamenti, sulle registrazioni e sulle immagini appartengono ai rispettivi titolari. La pubblicazione è subordinata alle necessarie autorizzazioni.
+
+### Versione 31
+
+Solo per **Tu scendi dalle stelle**, il karaoke permette di scegliere **Con voce** (audio originale) o **Base con guida** (accompagnamento senza cantato con melodia strumentale). Il cambio traccia riporta il brano all’inizio e non avvia la riproduzione. Sillabe, conto alla rovescia, prove di attacco e schermo intero sono identici per entrambe le tracce. Il pulsante **Ascolta MP3** e gli altri canti non cambiano.

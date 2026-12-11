@@ -2,7 +2,7 @@
 
 Libretto digitale dei canti del Presepe Vivente 2026 della Parrocchia Salesiana San Paolo di Cagliari, parte del progetto Liturgia digitale.
 
-**Versione 37 del libretto · 11/12/2026**
+**Versione 38 del libretto · 11/12/2026**
 
 - [Apri il libretto](https://gfantola.github.io/Canti-Presepe-2026/)
 - [Scarica il PDF da stampare](https://gfantola.github.io/Canti-Presepe-2026/Canti_Presepe_2026_da_stampare.pdf?v=37)
@@ -30,11 +30,11 @@ Libretto digitale dei canti del Presepe Vivente 2026 della Parrocchia Salesiana 
 | 8 | Il Signor verrà – Jingle Bells | — | — | — |
 | 9 | È Natale – Forza Venite Gente | Sì | [Apri](https://gfantola.github.io/Canti-Presepe-2026/karaoke/e-natale.html) | — |
 | 10 | Batti le ali | Sì | [Apri](https://gfantola.github.io/Canti-Presepe-2026/karaoke/batti-le-ali.html) | — |
-| 11 | Laudato sii, Signore mio | — | — | — |
+| 11 | Laudato sii, Signore mio | Melodia strumentale | [Apri](https://gfantola.github.io/Canti-Presepe-2026/karaoke/laudato-sii.html?v=38) | — |
 
 \* Accompagnamenti semplificati da verificare durante le prove; non sono trascrizioni delle registrazioni. La trasposizione modifica soltanto gli accordi a schermo, non l’audio.
 
-**Magnificat (1)**, **Il Signor verrà – Jingle Bells** e **Laudato sii, Signore mio** sono consultabili come testo: non hanno un MP3 nel libretto. Il **Magnificat RNS** è un canto distinto e ha il suo karaoke.
+**Magnificat (1)** e **Il Signor verrà – Jingle Bells** restano consultabili come testo: non hanno un MP3 nel libretto. Il **Magnificat RNS** è un canto distinto e ha il suo karaoke.
 
 ## Struttura e manutenzione
 
@@ -93,3 +93,7 @@ Nelle due strofe di **Il Natale di Francesco** gli attacchi della guida strument
 ### Versione 37
 
 Aggiunto il canto n. 11, **Laudato sii, Signore mio**, con il ritornello e le sette strofe trascritte dal foglio fornito. Aggiornato anche il PDF A4 fronte-retro, sempre a tre colonne per facciata. Nessun cambiamento ai karaoke esistenti.
+
+### Versione 38
+
+Il canto n. 11, **Laudato sii, Signore mio** (*Il canto della creazione*, Giosy Cento), ha il proprio karaoke: sette strofe, ritornello dopo ognuna, sillabe sincronizzate, indicatore d’attacco e accesso diretto alle strofe. Due MP3 strumentali con lo stesso tempo: **Melodia in evidenza** e **Base con guida**. Nuovo accompagnamento per il libretto, con la melodia controllata sul [riferimento MIDI della Parrocchia Santa Cecilia](https://www.parrocchie.it/bari/santacecilia/midi/canti_i.htm). La [registrazione originale](https://music.amazon.it/tracks/B00LR5JBIE) è linkata, non copiata. Il PDF non cambia.

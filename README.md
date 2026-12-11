@@ -2,10 +2,10 @@
 
 Libretto digitale dei canti del Presepe Vivente 2026 della Parrocchia Salesiana San Paolo di Cagliari, parte del progetto Liturgia digitale.
 
-**Versione 30 del libretto · 05/12/2026 – 12:14 (ora italiana)**
+**Versione 37 del libretto · 11/12/2026**
 
 - [Apri il libretto](https://gfantola.github.io/Canti-Presepe-2026/)
-- [Scarica il PDF da stampare](https://gfantola.github.io/Canti-Presepe-2026/Canti_Presepe_2026_da_stampare.pdf?v=21)
+- [Scarica il PDF da stampare](https://gfantola.github.io/Canti-Presepe-2026/Canti_Presepe_2026_da_stampare.pdf?v=37)
 
 ## Come si usa
 
@@ -30,10 +30,11 @@ Libretto digitale dei canti del Presepe Vivente 2026 della Parrocchia Salesiana 
 | 8 | Il Signor verrà – Jingle Bells | — | — | — |
 | 9 | È Natale – Forza Venite Gente | Sì | [Apri](https://gfantola.github.io/Canti-Presepe-2026/karaoke/e-natale.html) | — |
 | 10 | Batti le ali | Sì | [Apri](https://gfantola.github.io/Canti-Presepe-2026/karaoke/batti-le-ali.html) | — |
+| 11 | Laudato sii, Signore mio | — | — | — |
 
 \* Accompagnamenti semplificati da verificare durante le prove; non sono trascrizioni delle registrazioni. La trasposizione modifica soltanto gli accordi a schermo, non l’audio.
 
-**Magnificat (1)** e **Il Signor verrà – Jingle Bells** restano consultabili come testo: non hanno un MP3 nel libretto. Il **Magnificat RNS** è un canto distinto e ha il suo karaoke.
+**Magnificat (1)**, **Il Signor verrà – Jingle Bells** e **Laudato sii, Signore mio** sono consultabili come testo: non hanno un MP3 nel libretto. Il **Magnificat RNS** è un canto distinto e ha il suo karaoke.
 
 ## Struttura e manutenzione
 
@@ -88,3 +89,7 @@ In **È Natale** la melodia strumentale della **Base con guida** è più present
 ### Versione 36
 
 Nelle due strofe di **Il Natale di Francesco** gli attacchi della guida strumentale sono allineati ai tempi delle sillabe già pubblicati. Il testo, la traccia **Con voce**, il ritornello e il ponte non sono stati rielaborati.
+
+### Versione 37
+
+Aggiunto il canto n. 11, **Laudato sii, Signore mio**, con il ritornello e le sette strofe trascritte dal foglio fornito. Aggiornato anche il PDF A4 fronte-retro, sempre a tre colonne per facciata. Nessun cambiamento ai karaoke esistenti.

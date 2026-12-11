@@ -2,10 +2,10 @@
 
 Libretto digitale dei canti del Presepe Vivente 2026 della Parrocchia Salesiana San Paolo di Cagliari, parte del progetto Liturgia digitale.
 
-**Versione 41 del libretto · 11/12/2026**
+**Versione 42 del libretto · 11/12/2026**
 
 - [Apri il libretto](https://gfantola.github.io/Canti-Presepe-2026/)
-- [Scarica il PDF da stampare](https://gfantola.github.io/Canti-Presepe-2026/Canti_Presepe_2026_da_stampare.pdf?v=41)
+- [Scarica il PDF da stampare](https://gfantola.github.io/Canti-Presepe-2026/Canti_Presepe_2026_da_stampare.pdf?v=42)
 
 ## Come si usa
 
@@ -109,3 +109,7 @@ PDF interamente in A4 verticale: copertina e indice, seguiti da due fogli fronte
 ### Versione 41
 
 Rimossa la seconda occorrenza della strofa iniziale di *Tu scendi dalle stelle* dal libretto online e dal PDF. Allineati gli accordi al testo rimasto. Audio, karaoke e formato A4 verticale invariati.
+
+### Versione 42
+
+Riunito l’intero canto *È Natale – Forza Venite Gente* nella pagina 3 dei testi, senza cambiare le parole né il formato verticale.

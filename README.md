@@ -2,10 +2,10 @@
 
 Libretto digitale dei canti del Presepe Vivente 2026 della Parrocchia Salesiana San Paolo di Cagliari, parte del progetto Liturgia digitale.
 
-**Versione 38 del libretto · 11/12/2026**
+**Versione 39 del libretto · 11/12/2026**
 
 - [Apri il libretto](https://gfantola.github.io/Canti-Presepe-2026/)
-- [Scarica il PDF da stampare](https://gfantola.github.io/Canti-Presepe-2026/Canti_Presepe_2026_da_stampare.pdf?v=37)
+- [Scarica il PDF da stampare](https://gfantola.github.io/Canti-Presepe-2026/Canti_Presepe_2026_da_stampare.pdf?v=39)
 
 ## Come si usa
 
@@ -14,7 +14,7 @@ Libretto digitale dei canti del Presepe Vivente 2026 della Parrocchia Salesiana 
 - Nel karaoke la registrazione fa da voce guida. Il testo si colora secondo le sillabe cantate, mantenendo le parole intere. La riga successiva resta in anteprima e i passaggi tra righe sono sfumati.
 - La **corona rossa** si svuota negli ultimi **2,2 secondi** prima di una nuova entrata, non a ogni cambio di riga. I pulsanti sotto il lettore consentono di provare strofe, ritornelli o altri passaggi, a seconda del canto.
 - In **Schermo intero** il lettore e i comandi spariscono: rimangono il testo e la corona agli attacchi. Tocca il testo o premi Esc per tornare ai comandi.
-- Il **PDF** è un unico foglio A4 orizzontale, fronte-retro, con tre colonne per facciata e i loghi della parrocchia e di Don Bosco. Per la stampa fronte-retro seleziona **ribalta sul lato corto**.
+- Il **PDF** è in A4 orizzontale: un foglio di copertina e indice, seguito da due fogli di testi, fronte-retro, con tre colonne per facciata. Stampa selezionando **ribalta sul lato corto**. Per ristampare solo i canti, scegli le pagine 3–6.
 
 ## Repertorio
 
@@ -26,7 +26,7 @@ Libretto digitale dei canti del Presepe Vivente 2026 della Parrocchia Salesiana 
 | 4 | Magnificat (1) | — | — | — |
 | 5 | Sarà Natale se | Sì | [Apri](https://gfantola.github.io/Canti-Presepe-2026/karaoke/sara-natale-se.html) | — |
 | 6 | Tu scendi dalle stelle | Sì | [Apri](https://gfantola.github.io/Canti-Presepe-2026/karaoke/tu-scendi-dalle-stelle.html) | Sol maggiore* |
-| 7 | Magnificat – RNS | Sì | [Apri](https://gfantola.github.io/Canti-Presepe-2026/karaoke/magnificat-rns.html) | — |
+| 7 | Magnificat – RNS | Sì | [Apri](https://gfantola.github.io/Canti-Presepe-2026/karaoke/magnificat-rns.html?v=39) | — |
 | 8 | Il Signor verrà – Jingle Bells | — | — | — |
 | 9 | È Natale – Forza Venite Gente | Sì | [Apri](https://gfantola.github.io/Canti-Presepe-2026/karaoke/e-natale.html) | — |
 | 10 | Batti le ali | Sì | [Apri](https://gfantola.github.io/Canti-Presepe-2026/karaoke/batti-le-ali.html) | — |
@@ -97,3 +97,7 @@ Aggiunto il canto n. 11, **Laudato sii, Signore mio**, con il ritornello e le se
 ### Versione 38
 
 Il canto n. 11, **Laudato sii, Signore mio** (*Il canto della creazione*, Giosy Cento), ha il proprio karaoke: sette strofe, ritornello dopo ognuna, sillabe sincronizzate, indicatore d’attacco e accesso diretto alle strofe. Due MP3 strumentali con lo stesso tempo: **Melodia in evidenza** e **Base con guida**. Nuovo accompagnamento per il libretto, con la melodia controllata sul [riferimento MIDI della Parrocchia Santa Cecilia](https://www.parrocchie.it/bari/santacecilia/midi/canti_i.htm). La [registrazione originale](https://music.amazon.it/tracks/B00LR5JBIE) è linkata, non copiata. Il PDF non cambia.
+
+### Versione 39
+
+PDF reimpaginato con copertina, indice, due fogli di testo fronte-retro, interlinea maggiore e una riga vuota tra le strofe. Uniformata la grafia «Salvatore» nel libretto, nella stampa e nel karaoke del Magnificat RNS, senza modificare audio o tempi.

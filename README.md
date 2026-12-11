@@ -2,10 +2,10 @@
 
 Libretto digitale dei canti del Presepe Vivente 2026 della Parrocchia Salesiana San Paolo di Cagliari, parte del progetto Liturgia digitale.
 
-**Versione 39 del libretto · 11/12/2026**
+**Versione 40 del libretto · 11/12/2026**
 
 - [Apri il libretto](https://gfantola.github.io/Canti-Presepe-2026/)
-- [Scarica il PDF da stampare](https://gfantola.github.io/Canti-Presepe-2026/Canti_Presepe_2026_da_stampare.pdf?v=39)
+- [Scarica il PDF da stampare](https://gfantola.github.io/Canti-Presepe-2026/Canti_Presepe_2026_da_stampare.pdf?v=40)
 
 ## Come si usa
 
@@ -14,7 +14,7 @@ Libretto digitale dei canti del Presepe Vivente 2026 della Parrocchia Salesiana 
 - Nel karaoke la registrazione fa da voce guida. Il testo si colora secondo le sillabe cantate, mantenendo le parole intere. La riga successiva resta in anteprima e i passaggi tra righe sono sfumati.
 - La **corona rossa** si svuota negli ultimi **2,2 secondi** prima di una nuova entrata, non a ogni cambio di riga. I pulsanti sotto il lettore consentono di provare strofe, ritornelli o altri passaggi, a seconda del canto.
 - In **Schermo intero** il lettore e i comandi spariscono: rimangono il testo e la corona agli attacchi. Tocca il testo o premi Esc per tornare ai comandi.
-- Il **PDF** è in A4 orizzontale: un foglio di copertina e indice, seguito da due fogli di testi, fronte-retro, con tre colonne per facciata. Stampa selezionando **ribalta sul lato corto**. Per ristampare solo i canti, scegli le pagine 3–6.
+- Il **PDF** è in A4 verticale: un foglio di copertina e indice, seguito da due fogli di testi, fronte-retro, con due colonne per facciata. Stampa selezionando **ribalta sul lato lungo**. Per ristampare solo i canti, scegli le pagine 3–6.
 
 ## Repertorio
 
@@ -101,3 +101,7 @@ Il canto n. 11, **Laudato sii, Signore mio** (*Il canto della creazione*, Giosy 
 ### Versione 39
 
 PDF reimpaginato con copertina, indice, due fogli di testo fronte-retro, interlinea maggiore e una riga vuota tra le strofe. Uniformata la grafia «Salvatore» nel libretto, nella stampa e nel karaoke del Magnificat RNS, senza modificare audio o tempi.
+
+### Versione 40
+
+PDF interamente in A4 verticale: copertina e indice, seguiti da due fogli fronte-retro con testi in due colonne. Mantenute l’interlinea ampia e la riga vuota tra le strofe. Per la stampa fronte-retro si ribalta sul lato lungo. Testi, MP3 e karaoke invariati.

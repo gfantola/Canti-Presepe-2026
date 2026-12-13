@@ -2,7 +2,7 @@
 
 Libretto digitale dei canti del Presepe Vivente 2026 della Parrocchia Salesiana San Paolo di Cagliari, parte del progetto Liturgia digitale.
 
-**Versione 45 della web app · 13/12/2026**
+**Versione 46 della web app · 13/12/2026**
 
 - [Apri il libretto](https://gfantola.github.io/Canti-Presepe-2026/)
 - [Scarica il PDF da stampare](https://gfantola.github.io/Canti-Presepe-2026/Canti_Presepe_2026_da_stampare.pdf?v=43)
@@ -11,6 +11,7 @@ Libretto digitale dei canti del Presepe Vivente 2026 della Parrocchia Salesiana 
 
 ## Come si usa
 
+- **Libretto PDF da stampare** e **Apri PDF** aprono un’anteprima all’interno della web app. **Chiudi PDF** torna alla pagina di partenza; **Scarica PDF** salva il file originale.
 - **Copione** apre la trascrizione del Presepe Vivente, con indice dei sette quadri, personaggi, didascalie, battute e un PDF separato da quello dei canti. Dal menu **Evidenzia un personaggio** le sue battute risaltano senza nascondere le altre; la scelta si conserva solo nel browser.
 
 - Tocca il titolo di un canto per aprire il testo. Puoi cercare per numero, titolo o parole, salvare i preferiti, cambiare tema e ingrandire il testo.
@@ -129,3 +130,8 @@ Nuova copertina ad acquerello nel PDF scaricabile. Indice e quattro pagine dei c
 ### v45 · 13/12/2026
 
 - Copione con palette, intestazione e schede del libretto dei canti. Evidenziazione locale per personaggio, con dimensione del testo e tema regolabili. I PDF restano invariati.
+
+### v46 · 13/12/2026
+
+- Rimosso Frate Bernardo dall’elenco del copione digitale e dal relativo PDF; battute, quadri e libretto dei canti invariati.
+- Aggiunta anteprima interna per entrambi i PDF, con chiusura sempre visibile. Rigenerare le pagine con `python scripts/anteprime-pdf.py` (PyMuPDF e Pillow) quando si aggiorna un PDF.

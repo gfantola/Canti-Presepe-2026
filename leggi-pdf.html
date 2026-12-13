@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#a71d24">
+<title>Leggi PDF · Presepe Vivente</title>
+<style>
+:root{color-scheme:light;--surface:#fffaf6;--ink:#28201e;--accent:#a71d24;--line:#e4d8d2;--bg:#eee8e3}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--surface:#241d1c;--ink:#f8efeb;--accent:#f29c9f;--line:#55403e;--bg:#191515}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,sans-serif}
+header{position:sticky;top:0;z-index:1;background:var(--surface);border-bottom:1px solid var(--line);padding:calc(8px + env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) 8px max(12px,env(safe-area-inset-left))}
+.bar{max-width:760px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.action{min-height:44px;display:inline-flex;align-items:center;padding:0 12px;color:var(--accent);border:1px solid var(--line);border-radius:11px;background:var(--surface);font-size:.875rem;font-weight:650;text-decoration:none}
+.action:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+main{width:min(100%,760px);margin:auto;padding:14px 8px max(18px,env(safe-area-inset-bottom))}
+h1{font:700 clamp(1.25rem,4.6vw,1.8rem) Georgia,serif;text-align:center;margin:0 0 14px}
+figure{margin:0 0 14px;text-align:center}
+figure img{display:block;width:100%;height:auto;aspect-ratio:210/297;background:#fff;border-radius:4px;box-shadow:0 2px 6px #0002}
+figcaption{font-size:.8rem;margin-top:5px}
+.notice{text-align:center;padding:20px}
+</style>
+<script defer src="leggi-pdf.js?v=46"></script>
+</head>
+<body>
+<header><nav class="bar" aria-label="Azioni PDF"><a class="action" id="close" href="./?v=46">‹ Chiudi PDF</a><a class="action" id="download" href="Canti_Presepe_2026_da_stampare.pdf?v=43" download>Scarica PDF</a></nav></header>
+<main><h1 id="title">Libretto dei canti</h1><div id="pages"></div>
+<noscript><p class="notice">Attiva JavaScript per leggere l’anteprima oppure usa <strong>Scarica PDF</strong>.</p></noscript></main>
+</body>
+</html>
